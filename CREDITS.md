@@ -85,6 +85,11 @@ Wallpapers de Santa Muerte y de la parca bajados de wallpaperaccess.com y wallpa
 - `chihuahua.jpg`: [IgorTheChihuahua.png](https://commons.wikimedia.org/wiki/File:IgorTheChihuahua.png), BananaYesterday, CC BY-SA 4.0 (el sticker es obra derivada, misma licencia)
 - `desmo_si_jalo` usa `src/kratos/kratos_serio.jpg` y `desmo_ahorita_voy` la foto del moai (CC BY-SA 4.0, igual que los demás stickers del moai, igual que `lot_moai`).
 
+## Cumpleaños (`src/cumple/`, sticker `pinkie_cumple_tiffany`)
+
+- `pinkie_carrito.png`: Pinkie Pie empujando el carrito con el pastel, arte oficial de Hasbro (de la [MLP-FLA-Collection](https://archive.org/details/MLP-FLA-Collection)), vía [ponerpics.org](https://ponerpics.org/images/7238085); reducido a 1400 px y sin la sombra del piso. `cumple.py` le quita el halo de las velas y anima las flamas.
+- `tiffany.jpg`: foto de producto de la muñeca *Bride of Chucky Talking Tiffany* de Mezco, de [halloweencostumes.com](https://www.halloweencostumes.com/bride-of-chucky-tiffany-15-talking-doll.html) ([imagen](https://images.halloweencostumes.com/products/42986/1-1/bride-of-chucky-tiffany-15-talking-doll1.jpg)), autor y licencia por confirmar. `tiffany_cut.png` es el recorte con rembg (`u2net_human_seg`).
+
 ## Imágenes de ponis
 
 | Archivo | Fuente |

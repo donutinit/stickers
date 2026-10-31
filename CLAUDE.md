@@ -37,7 +37,7 @@ Stickers de WhatsApp para el dueño del repo (español mexicano, humor irónico 
 - `src/*.py` — un script por familia; cada uno escribe frames en `src/<algo>frames/<nombre>/f00.png…` + `delays.txt` (ms por frame). Esas carpetas están en `.gitignore`.
 - `src/encode.sh <frames_dir> <out.webp> [q]` — animado. Fijos: `cwebp -q 75-85 in.png -o out.webp`.
 - `src/gallery.py` — regenera/verifica la galería del README.
-- Assets: `src/pp`, `src/rd`, `src/m6`, `src/kit` (ponis, fandom wiki), `src/kratos` (+ `cut/` sin fondo), `src/arte`, `src/bm` (Commons), `src/fotos` (fotos reales + `*_cut.png`), `src/calacas` (wallpapers) y `src/desmo` (Commons), `src/emoji` (Twemoji PNG 150 px), `src/fonts`.
+- Assets: `src/pp`, `src/rd`, `src/m6`, `src/kit` (ponis, fandom wiki), `src/kratos` (+ `cut/` sin fondo), `src/arte`, `src/bm` (Commons), `src/fotos` (fotos reales + `*_cut.png`), `src/calacas` (wallpapers), `src/desmo` (Commons), `src/cumple` (Pinkie con carrito y Tiffany sin fondo; `cumple.py`), `src/emoji` (Twemoji PNG 150 px), `src/fonts`.
 - Módulos compartidos: `m6.py` (texto meme `meme_text`/`meme_block`, `grad_text`, `emoji`, `sparkle`, `rounded`), `tias.py` (`build` de tarjeta de tía con chequeo de cara), `kratos.py` (`head`, `cute`), `semana.py` (`photo`, `cut`, `glow_behind`, `cursive`), `blackmetal.py` (`grim`, `spiky_logo`), `buchon.py` (`base_frames`), `moai_common.py` (capas del moai + `shot`).
 - Ojo: `moai.py` se ejecuta al importarse (regenera `moaiframes/`).
 
