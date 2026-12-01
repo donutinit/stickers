@@ -65,14 +65,24 @@ Stickers de WhatsApp: ponis, moai gigachad, tarjetas de tía y frases. Todos son
 
 ```bash
 cd src
-PY=~/ml/envs/rembg/bin/python        # pillow, numpy, scipy, rembg (en lizeth; ver ~/ml/README.md)
+PY=~/ml/venvs/rembg/bin/python       # Pillow, NumPy, SciPy y rembg (ver ~/ml/README.md)
 ./get_impact.sh                      # Impact no se puede redistribuir; esto la baja de las core fonts de Microsoft
 $PY m6.py                            # cada script escribe sus frames en src/*frames/
 ./encode.sh m6frames/c_pinkie out/c_pinkie.webp 60   # frames + delays.txt -> WebP animado
 $PY gallery.py && $PY gallery.py --check             # la galería del README lista TODOS los stickers de packs/
 ```
 
-Necesitas `img2webp`/`cwebp` (libwebp), ImageMagick y `7z` (solo para `get_impact.sh`).
+Ejecuta los generadores desde `src/`: usan rutas relativas y se importan entre sí. Cada uno guarda sus cuadros en `src/*frames/<sticker>/` con `delays.txt` en milisegundos. Esas carpetas no se versionan. La galería solo lee los stickers finales de `packs/` y se puede regenerar con Python sin el entorno de ML.
+
+Necesitas `img2webp`, `cwebp` y `webpmux` (libwebp), ImageMagick y `7z` (solo para `get_impact.sh`). Impact queda en `~/.local/share/fonts/Impact.TTF` y no entra a Git.
+
+### Recetas de edición
+
+* Para fijos, empieza con `cwebp -q 80 in.png -o out.webp`. Para animados, usa `encode.sh`: fuerza cuadros completos (`-kmin 0 -kmax 1`) y evita líneas negras en WhatsApp.
+* `img2webp` junta cuadros idénticos y WhatsApp puede cortar la pausa resultante. Divide la pausa en tramos de hasta 750 ms con un cambio mínimo, por ejemplo un rebote de 2 px.
+* Si el animado no cabe en 500 KB, reduce cuadros o desenfoca un poco el fondo fotográfico antes de bajar la calidad. La transparencia con brillo pesa más que un fondo opaco.
+* Para recortar, prueba `isnet-general-use`; usa `u2net_human_seg` para personas cuando el general deje fondo. Quita islas con `scipy.ndimage.label` y los residuos pegados al sujeto por color.
+* Para texto gótico usa New Rocker si UnifrakturMaguntia hace que la k, la d o la V sean difíciles de leer. Revisa el resultado con los fondos claro y oscuro de WhatsApp.
 
 | Script | Qué hace |
 |---|---|
@@ -93,6 +103,10 @@ Necesitas `img2webp`/`cwebp` (libwebp), ImageMagick y `7z` (solo para `get_impac
 | `blackmetal_ponis.py` | black metal con ponis: foto de flash, corpse paint |
 | `kratos.py` | Kratos cute: cabeza recortada con rembg, moños, corazones y letra cursiva |
 | `voluntad.py` | «Gracias a Dios» en tía con cada pony y «Que sea la voluntad de Dios» en todos los estilos |
+| `cumple.py` | Pinkie con carrito y Tiffany recortada |
+| `loteria.py` | carta de lotería con tipografía Rye, número y nombre irónico |
+| `desmo.py` | foto con filo blanco sobre negro, texto Roboto y título Tinos |
+| `calacas.py` | Santa Muerte y la parca, frase en minúsculas en Roboto Medium y efecto JPEG |
 | `chayanne.py` | Kratos al estilo de las imágenes de Chayanne de las tías (gatito, rosa, sol, cabezón en corazón) |
 | `semana.py` | Kratos Chayanne para cada día de la semana, con fotos reales de flores y fondos |
 | `buenosdias.py` | 10 Buenos Días de Kratos con fotos reales y todos sus recortes |
@@ -102,4 +116,10 @@ Necesitas `img2webp`/`cwebp` (libwebp), ImageMagick y `7z` (solo para `get_impac
 | `gallery.py` | regenera la galería del README desde `packs/` (`--check` verifica que no falte ninguno) |
 | `encode.sh` | codifica con `-kmin 0 -kmax 1` (todos los frames completos) |
 
-Ver [CREDITS.md](CREDITS.md) para el origen y licencia de cada imagen, emoji y fuente.
+### Reutilizar estilos
+
+Para «en todos los estilos», toma `voluntad.py` o `valgo.py` como punto de partida: Impact blanco, arte clásico con marco y placa, minimal suizo con número y definición, black metal con espinas y emoji tierno, moai fijo o animado, ponis, tarjetas de tía, buchones, Kratos cute y Chayanne, lotería, desmotivaciones y calacas.
+
+Los ayudantes compartidos viven en `m6.py` (texto meme, degradados, emoji y destellos), `tias.py` (tarjeta y chequeo de cara), `kratos.py` (cabeza y moño), `semana.py` (fotos, recortes, brillo y cursiva), `blackmetal.py` (fondos y logo), `buchon.py` (marcos) y `moai_common.py` (capas y toma). No importes `moai.py` solo para tomar un ayudante: regenera sus cuadros al importarse.
+
+Busca los recursos en `src/`: ponis en `pp/`, `rd/`, `m6/` y `kit/`; Kratos y sus recortes en `kratos/`; fotos y recortes en `fotos/`; fuentes, emojis y fondos en `fonts/`, `emoji/`, `arte/`, `bm/`, `calacas/`, `desmo/` y `cumple/`. Ver [CREDITS.md](CREDITS.md) para el origen y licencia de cada recurso.
