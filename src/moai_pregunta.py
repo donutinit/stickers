@@ -2,6 +2,7 @@
 import os
 from PIL import Image
 import m6
+import moai  # regenerates moaiframes
 
 here = os.path.dirname(os.path.abspath(__file__))
 src, dst = os.path.join(here, "moaiframes"), os.path.join(here, "moaiqframes")
