@@ -4,9 +4,9 @@ El código (`src/*.py`, `src/*.sh`) es MIT. Todo lo demás es de sus autores:
 
 - **My Little Pony: Friendship is Magic** y sus personajes © Hasbro. El arte oficial y los vectores fan (archivos `FANMADE_*`) son de sus autores y se tomaron de [mlp.fandom.com](https://mlp.fandom.com); están aquí como fan art sin fines de lucro. Si eres autor de alguno y quieres que lo quite, abre un issue.
 - **Kratos** (*God of War*) © Sony Interactive Entertainment / Santa Monica Studio. Imágenes promocionales y capturas en `src/kratos/`, usadas como fan art sin fines de lucro; fondo quitado con [rembg](https://github.com/danielgatis/rembg).
-- **Foto del moai** (`src/moai_big.jpg` y todos los stickers `moai_*`): [Michael Barera](https://commons.wikimedia.org/wiki/User:Michael_Barera), *Milwaukee Public Museum February 2023 19 (Oceania--The Living Faces of Rapa Nui)*, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Milwaukee_Public_Museum_February_2023_19_(Oceania--The_Living_Faces_of_Rapa_Nui).jpg). Los stickers del moai son obras derivadas (recorte, blanco y negro, animación) y se comparten bajo la misma licencia CC BY-SA 4.0.
+- **Foto del moai** (`src/moai_big.jpg`, todos los stickers `moai_*` y `bm_pony_moai`): [Michael Barera](https://commons.wikimedia.org/wiki/User:Michael_Barera), *Milwaukee Public Museum February 2023 19 (Oceania--The Living Faces of Rapa Nui)*, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Milwaukee_Public_Museum_February_2023_19_(Oceania--The_Living_Faces_of_Rapa_Nui).jpg). Los stickers del moai son obras derivadas (recorte, blanco y negro, animación) y se comparten bajo la misma licencia CC BY-SA 4.0.
 - **Emojis** (`src/emoji/`): [Twemoji](https://github.com/jdecked/twemoji), © Twitter, Inc. y colaboradores, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-- **Fuentes:** [Pacifico](https://github.com/googlefonts/Pacifico), [New Rocker](https://fonts.google.com/specimen/New+Rocker), [Fredoka](https://fonts.google.com/specimen/Fredoka), [Rye](https://fonts.google.com/specimen/Rye), [EB Garamond](https://github.com/octaviopardo/EBGaramond12), [UnifrakturMaguntia](https://fonts.google.com/specimen/UnifrakturMaguntia), [Playfair Display](https://github.com/clauseggers/Playfair), [Inter](https://github.com/rsms/inter), [Roboto](https://github.com/googlefonts/roboto-3-classic) y [Tinos](https://github.com/googlefonts/tinos), SIL Open Font License 1.1 (`src/OFL-*.txt`, `src/fonts/OFL-*.txt`). Impact es de Microsoft y no se incluye (`src/get_impact.sh` la descarga).
+- **Fuentes:** [Pacifico](https://github.com/googlefonts/Pacifico), [New Rocker](https://fonts.google.com/specimen/New+Rocker), [Fredoka](https://fonts.google.com/specimen/Fredoka), [Rye](https://fonts.google.com/specimen/Rye), [EB Garamond](https://github.com/octaviopardo/EBGaramond12), [UnifrakturMaguntia](https://fonts.google.com/specimen/UnifrakturMaguntia), [Playfair Display](https://github.com/clauseggers/Playfair), [Inter](https://github.com/rsms/inter), [Roboto](https://github.com/googlefonts/roboto-3-classic) y [Tinos](https://github.com/googlefonts/tinos), y, sin uso en las recetas actuales, [Grenze Gotisch](https://github.com/Omnibus-Type/Grenze-Gotisch), [Jacquard 24](https://github.com/scfried/soft-type-jacquard), [Metal Mania](https://fonts.google.com/specimen/Metal+Mania) y [Pirata One](https://fonts.google.com/specimen/Pirata+One), SIL Open Font License 1.1 (`src/OFL-*.txt`, `src/fonts/OFL-*.txt`). Impact es de Microsoft y no se incluye (`src/get_impact.sh` la descarga).
 
 ## Pinturas y grabados (`src/arte/`, stickers `arte_*`)
 
@@ -39,7 +39,7 @@ Obras de Francisco de Goya (1746–1828) y Gustave Doré (1832–1883), dominio 
 - `kittelsen_draugen.jpg`: [Draugen.jpg](https://commons.wikimedia.org/wiki/File:Draugen.jpg) — Theodor Kittelsen, Public domain
 - `munch_grito.jpg`: [The Scream MET DP860367.jpg](https://commons.wikimedia.org/wiki/File:The_Scream_MET_DP860367.jpg) — Edvard Munch (Metropolitan Museum of Art), CC0
 
-## Fotos reales (`src/fotos/`, stickers `kratos_semana_*`)
+## Fotos reales (`src/fotos/`, stickers `kratos_semana_*` y `kratos_bd_*`)
 
 - `rosa.jpg`: [Red rose flower close up.jpg](https://commons.wikimedia.org/wiki/File:Red_rose_flower_close_up.jpg) — Drsssuresh1961, CC BY-SA 4.0 (el sticker es obra derivada, misma licencia)
 - `girasol.jpg`: [Young sunflower with clear sky background.jpg](https://commons.wikimedia.org/wiki/File:Young_sunflower_with_clear_sky_background.jpg) — strumswell, CC BY-SA 2.0 (el sticker es obra derivada, misma licencia)
@@ -52,6 +52,10 @@ Obras de Francisco de Goya (1746–1828) y Gustave Doré (1832–1883), dominio 
 - `bokeh.jpg`: [Abstract bokeh lights (22142580635).jpg](https://commons.wikimedia.org/wiki/File:Abstract_bokeh_lights_(22142580635).jpg) — Jim Killock, CC BY-SA 2.0 (el sticker es obra derivada, misma licencia)
 - `mariposa.jpg`: [ComputerHotline - Danaus plexippus (by) (3).jpg](https://commons.wikimedia.org/wiki/File:ComputerHotline_-_Danaus_plexippus_(by)_(3).jpg) — Thomas Bresson, CC BY 2.0
 - `tulipanes.jpg`: [Tulip Field Tulips Red Holland Nature Flowers.jpg](https://commons.wikimedia.org/wiki/File:Tulip_Field_Tulips_Red_Holland_Nature_Flowers.jpg) — Filio, CC0
+
+## Candidatas (`src/arte/cand/`, `src/bm/cand/`, `src/bm/cand2/`, `src/fotos/cand/`)
+
+Miniaturas de Wikimedia Commons que se bajaron para elegir; las elegidas están en las listas de arriba. El `titles.tsv` de cada carpeta da el número de imagen, su título en Commons (`https://commons.wikimedia.org/wiki/` + título) y su licencia. Autores: por confirmar en la página de cada archivo.
 
 ## Calacas (`src/calacas/`, stickers `calaca_*` y `lot_muerte`)
 
