@@ -224,8 +224,11 @@ if __name__ == "__main__":
         frames, face = build(cfg)
         cfg["out"] += "_transp" if TRANSPARENT else ""
         d = os.path.join(here, "sframes", cfg["out"]); os.makedirs(d, exist_ok=True)
+        for f in os.listdir(d):  # FRAMES can shrink between runs
+            os.remove(os.path.join(d, f))
         for i, f in enumerate(frames):
             f.save(os.path.join(d, f"f{i:02d}.png"))
+        open(os.path.join(d, "delays.txt"), "w").write(" ".join(["150" if TRANSPARENT else "110"] * len(frames)))
         # debug preview with face box
         p = frames[0].copy(); ImageDraw.Draw(p).rectangle(face, outline="cyan", width=2)
         p.save(os.path.join(here, "sframes", cfg["out"] + "_dbg.png"))

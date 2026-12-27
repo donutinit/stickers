@@ -107,4 +107,5 @@ for i in range(N):
 os.makedirs(os.path.join(here, "tframes"), exist_ok=True)
 for i, f in enumerate(frames):
     f.save(os.path.join(here, "tframes", f"f{i:02d}.png"))
+open(os.path.join(here, "tframes", "delays.txt"), "w").write(" ".join(["150"] * len(frames)))
 print("ok")
